@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Learn programming</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/katex.min.css" integrity="sha384-D+9gmBxUQogRLqvARvNLmA9hS2x//eK1FhVb9PiU86gmcrBrJAQT8okdJ4LMp2uv" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <!-- Blog Detail Start -->
+                    <div class="mb-5">
+                        <img class="img-fluid w-100 rounded mb-5" src="img/blog-1.jpg" alt="">
+                        <h1 class="mb-4">Oddiy iteratsiya usuli</h1>
+                        <p>
+                            <h5 align="justify">
+                                1.  x<sub>0</sub> = - 0.4; ε = 0.0001 va  n = 0 deb belgilaymiz, <br>
+                                2.  Yaqinlashuvchi iteratsion jarayonni hisoblaymiz <br> <br>
+                                <center>
+                                    x<sub>n+1</sub>=0,5(sinx<sup>2</sup><sub>n</sub> - 1)
+                                </center> <br> <br>
+                                3.  δ = x<sub>n+1</sub>-x<sub>n</sub> farqini hisoblaymiz va n ning qiymatini bittaga oshiramiz. <br>
+                                4.  Shartni tekshirish |δ| > ε. Agar bu shart bajarilsa, u holda x<sub>n+1</sub>=0,5(sinx<sup>2</sup><sub>n</sub>- 1)formulasi yordamida keyingi x<sub>n+1</sub> ni taqriban hisoblashga qaytamiz, ya’ni 2-bandga. Agar shart bajarilmasa, ya’ni |δ| ≤ ε bo‘lsa, keyin natijani n+1 deb hisoblaymiz va hisoblashni tugatamiz. Bunday holda, n qiymati bajarilgan iteratsiyalar soniga teng bo'ladi. <br>
+                                Blok-sxema va dasturni yaratishda x<sub>n</sub> indeksli o‘zgaruvchini kiritishning hojati yo‘q, chunki natijada bitta raqam (tenglamaning ildizi) bo‘ladi va barcha keyingi yaqinlashishlar keraksizdir. Bundan tashqari, har bir n indeks qiymati uchun x<sub>n</sub> ga kompyuter xotirasida joy ajratiladi, bu esa xotiradan asossiz foydalanishga olib keladi. Hisoblashning har bir bosqichida faqat ikkita qo‘shni yaqinlashuvni eslab qolish kerak, shuning uchun biz x<sub>n</sub> yaqinlashuvini x bilan, x<sub>n+1</sub> yaqinligini y bilan belgilaymiz. Har bir iteratsiya oxirida biz x = y ni qabul qilamiz. <br>
+                                Ushbu belgilashlarni hisobga olgan holda iteratsiya usuli yordamida tenglamani yechish algoritmining blok-sxemasi 1-rasmda keltirilgan.
+                                Blok-sxema bo‘yicha tushuntirishlar. <br>
+                                1.  Funksiya operatori yordamida tasvirlangan ko‘rib chiqilayotgan funksiyani belgilaydi. <br>
+                                2. x ildizning dastlabki yaqinlashuvini, ildizni hisoblashning aniqligini ε va bajarilgan iteratsiyalar sonini n (n = 0 - bitta takrorlash bajarilmagan) belgilaydi. <br>
+                                3. ildizning keyingi yaqinlashuvini hisoblaydi. <br>
+                                4. keyingi va oldingi yaqinlashishlar orasidagi farqni hisoblab chiqadi va bu farqning modulini hisoblaydi. <br>
+                                5. keyingi y ning taqribiy qiymatini oldingisiga yo‘naltiradi (keyingi iteratsiyaga tayyorlanmoqda). <br>
+                                6. iteratsiya sonini 1 ga oshiradi. <br>
+                                7. aniqlikni tekshirishni amalga oshiradi. Belgilangan aniqlikka erishilmasa (δ - ε > 0), tsikl 2 ga qaytadi, u yerda keyingi yaqinlashuv hisoblab chiqiladi. Aniqlikka erishilganda (δ < ε)  7 ga o‘tadi. <br>
+                                8. aniqlangan ildiz qiymatini va bajarilgan iteratsiyalar sonini chop etadi. <br> <br>
+                                <img src="img/oddiy1.JPG">
+
+
+
+
+
+
+
+
+                                
+
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                                
+                            </h5> <br>
+                           
+                        </p>
+                    </div>
+                    <!-- Blog Detail End -->
+    
+                   
+                </div>
+    
+                <!-- Sidebar Start -->
+                <div class="col-lg-4">
+                   
+    
+                    <!-- Category Start -->
+                    <div class="mb-5 wow slideInUp" data-wow-delay="0.1s">
+                        <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                            <h3 class="mb-0">Kategoriyalar</h3>
+                        </div>
+                        <div class="link-animated d-flex flex-column justify-content-start">
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Oddiy iteratsiya usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Nyuton (urinmalar) usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Vatarlar usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Algoritmik usul</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Kesmani teng 2 ga bo‘lish usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Kombinatsiyalangan usul</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Boshqa usullar</a>
+                        </div>
+                    </div>
+                    <!-- Category End -->
+    
+                    
+                </div>
+                <!-- Sidebar End -->
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+  
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <!-- The loading of KaTeX is deferred to speed up page rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/katex.min.js" integrity="sha384-483A6DwYfKeDa0Q52fJmxFXkcPCFfnXMoXblOkJ4JcA8zATN6Tm78UNL72AKk+0O" crossorigin="anonymous"></script>
+
+    <!-- To automatically render math in text elements, include the auto-render extension: -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/contrib/auto-render.min.js" integrity="sha384-yACMu8JWxKzSp/C1YV86pzGiQ/l1YUfE8oPuahJQxzehAjEt2GiQuy/BIvl9KyeF" crossorigin="anonymous"
+        onload="renderMathInElement(document.body);"></script>
+</body>
+
+</html>

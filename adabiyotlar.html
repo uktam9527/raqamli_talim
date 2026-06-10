@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Learn programming</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+<style>
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #DDD;
+}
+
+tr:hover {background-color: #D6EEEE;}
+
+.accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+.active, .accordion:hover {
+  background-color: #ccc; 
+}
+
+.panel {
+  padding: 0 18px;
+  display: none;
+  background-color: white;
+  overflow: hidden;
+}
+</style>
+</head>
+
+<body>
+
+   <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container py-5">
+                <div class="section-title text-center position-relative pb-3 mb-5 mx-auto" style="max-width: 600px;">
+                    <h5 class="fw-bold text-primary text-uppercase">O'quv-uslubiy ma'lumotlar</h5>
+                    <h1 class="mb-0">Xorijiy adabiyotlar, BMI, Dissertatsiya, maqola va kitoblar</h1>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-12 col-md-6 wow zoomIn" data-wow-delay="0.3s">
+                        <div class="service-item bg-light rounded d-flex flex-column align-items-center justify-content-center text-center">
+                            <img src="img/adabiyot1.png">
+                            <h4 class="mb-3">Fan bo'yicha nazariy ma'lumotlar, adabiyotlar ro'yxati va boshqa turdagi zaruriy ta'lim resurslari</h4>                            
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+            </div>
+      <!-- Spinner Start -->
+
+    <button class="accordion">Bitiruv malakaviy ishlar (BMI)</button>
+    <div class="panel">
+       <table id="tr">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const title = [
+            "Akademik litseyda iqtidorli talabalarni aniqlash standarttest tizimlarini tadqiq etish",
+            "Chet tili dаrslаridа grаmmаtik ko‘nikmаlаrni shаkllаntishishgа mo‘ljаllаngаn elektron ishlаnmа ishlаb chiqish mаvzusidаgi",
+            "Fаnlаrni о‘qitishdа steаm dаsturi bо‘yiсhа intеgrаtsiyаlаshgаn о‘qitish tаjribаsidаn fоydаlаnish",
+            "Ilmiy tezislar turlari va yozish qoidalari",
+            "Informatika va axborot texnologiyalari darsligi asosida 8-sinf o‘quvchilari uchun elektron o‘quv darsligini yaratish",
+            "Ingliz tilidan sertifikat olishga tayyorgarlik ko`rish uchun web sahifa yaratish",
+            "Interfaol taqdimotlar yaratishga moʻljallangan vositalarni tahlil qilish va amaliyotga tatbiq qilish metodikasi",
+            "Ixtisoslik fanlarini o‘qitishni tashkil etish uchun mobil ilova ishlab chiqish",
+            "LСL оnlаyn аrizа tоpshirish mоbil ilоvаsining yаrаtish vа tаhlili",
+            "Maktablarida ixtisoslik fanlarni virtual laboratoriyalardan foydalanish tahlili",
+            "Matematika fanini o‘qitish bo‘yicha elektron resurs yaratish (chiziqli algebra misolida)",
+            "Mustaqil ta’limni tashkil etishda ommaviy ochiq onlayn kurslardan foydalanish metodikasi (udacity, coursera, intuit, skillbox misolida)",
+            "O‘smir yoshidagi bolalar uchun grafik dasturlarni o‘rgatuvchi   elektron ilova ishlab chiqish",
+            "Oliy ta’lim muassasiga abituriyentlarni jalb qilishda smm (sоcial media marketing)ning rоli",
+            "Smart muhiti uchun Google Clasroom imkoniyatlaridan foydalanib onlayn oquv kurslarini yaratish va ulardan foydalanish metodikasini ishlab chiqish",
+            "Ta‘lim jarayonida bulutli texnologiyalardan foydalanish usullari va o‘qitish metodikasini ishlab chiqish",
+            "Tаʼlimdа rаqаmli tеxnоlоgiyаlаr fаnidаn еlеktrоn o‘quv ishlаmаlаrni lоyhаlаsh",
+            "Umum ta’lim maktablarida fizika fanini o‘qitishda interaktiv vositalardan foydalanish metodikasini ishlab chiqish",
+            "Umumiy o‘rta talim maktablarida gеomеtriya fanini o‘qitishda gеogеbra dasturini qo‘llash mеtodikasini ishlab chiqish",
+            "Umumiy o’rta ta’lim maktablarida kompyuter animatsiyasini o’qitish metodikasini ishlab chiqish",
+            "Zamonaviy maktablarning taʼlim jarayonida elektron taʼlim vositalaridan foydalanish",
+            "Аbituriyentlаr uchun mаtemаtikаdаn o`quv qo`llаnmаni kompyuter dаsturlаri yordаmidа yаrаtish loyihаsini ishlаb chiqish",
+            "О‘quv jarayоnini faоl tashkil etishda zamоnaviy usul va metоdlarni qо‘llash",
+            "Оʻzbekistоn Barkamоllik uchun taʼlim dasturi lоyihasida nashr etilgan 5-sinflar uchun Infоrmatika va axbоrоt texnоlоgiyalari darsligi asоsida elektrоn оʻquv darslik lоyihasini yaratish"
+          ];
+          const link = [
+            "https://docs.google.com/document/d/1SBZl1GRSw7xfZLHWVGsvtEW4bxioXQHS/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1cklTHsPczzQsHbAzdArTxbtrrNJnVbm6/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/18lh2nquqVotJp3rpn8wVvtj_kuJQbQ1h/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1L0EhrxhLBAWu-uXrTXfiiUmuiNaiHkxt/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/11RMUpGlO01yFQ519SlgpAPOtAQeT68Ir/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1RSb-ad4-qCMtrugQv_dLaMVw53V-9FxO/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1ZM6GDcAa-Tap26KeEgJ-8S8leP18nia2/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/11nJdOBo653N3NVD9I2dREcnX8R2G_3xG/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1i4ZndEhqL8lgq5SWFXsUBSX6FTauSAYa/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/15H9wlpzlnjb9QqZE0mCEpBpYFUHwcn8m/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1YCwwb8pNIYlqdDs-14rsbh4xsz9IQ0im/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/17n2KyUB6Rh_XJiF2j_o9K31NtPv0jqKI/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1HmgJm5JgYjxSqnRs5RVEgyp6VHexyZXt/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/18mI4wP1AqHoC7WOO80luQh3Q4v3PqhW-/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1an_I0nby1Xt7ZcnCfQ8MGdNhOXVEWd0-/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1ozexHEjDyVF1dCZfrE-4mYTYsioJUx60/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/10XSWEpROfKk2BGZnUhumrUeFQZSruUm6/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1fFHoVYhuTiT_FKOXjTTANFTMtTH0XdmT/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Jew7bkuatYLSfA9_Ir3xVlYe2l_lx34t/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/12YpyyuRA4-Lp8B9TTefeN988RqwHxVkJ/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Z4xpKJPNzrZYD1MidRspMkWO0tA1HBAb/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1H9Tf3aW1slZwm6OuQSswIOwwp1C0308B/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1x0UDJfqieQpTSbpOyfFVfqwTPggEFyfx/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+          ];"https://docs.google.com/document/d/1A8nATt383x_VBLVkHd8bEE8WGeHdiQxo/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true"
+        
+        for (var i = 0; i <= title.length-1; i++) {
+          document.getElementById("tr").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+title[i]+"</td><td><a href=\""+link[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Magistr dissertatsiyalar</button>
+    <div class="panel">
+      <table id="trmagistr">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titlemagistr = [
+            "TA’LIM MUASSASALARIDA OMMAVIY OCHIQ ONLAYN KURSLARDAN FOYDALANISH USLUBLARINING QIYOSIY TAHLILI",
+            "Neyroaxborot tarmoqlarini meditsinada qo’llash usullari tadqiqi",
+            "MAKTABGACHA VA BOSHLANG‘ICH TA’LIM UZVIYLIGI VA UZLIKSIZLIGINI TA’MINLASH MEXANIZMINI RIVOJLANTIRISH",
+            "MAKTABGACHA TA‘LIM PEDAGOGLARINING KREATIV KOMPETENTLIGINI TAKOMILLASHTIRISH",
+            "MAKTAB OʻQUVCHILARIDA IJODKORLIKNI RIVOJLANTIRISH METODIKASI",
+            "Maktab o'quvchilarida ijodkorlikni rivojlantirish metodikasini takomillashtirish",
+            "KREDIT-MODUL TIZIMI SHAROITIDA PEDAGOGIK O‘LCHOVLARNING DIDAKTIK VAZIFALARINI AMALGA OSHIRISH TEXNOLOGIYALARI",
+            "INFORMATION SECURITY SYSTEM AND METHODOLOGY IN THE RAILWAY SYSTEM",
+            "Boshlang`ich  sinf  O`qish  darsliklarida  Vatan mavzusining  yaratilish  tizimi",
+            "ТA’LIMDA KREATIV PEDAGOGIKANI TAKOMILLASHTIRISH   METODIKASI"
+          ];
+          const linkmagistr = [
+            "https://docs.google.com/document/d/1lkTpn0mcLCzmgaM0RT1daliVopxe1eRX/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Bn5ZtUhf4fi5ZUvudBm_Cm1rpUS4OXqA/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1gTkYsmc5Tv8x-__05-JlP2yM1mbKtpSN/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1EU1JWUYoHk4RxaSATSKerP-lvqb6O1F2/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Keeuq1uvUOOtpdSkV_g34ioilWvGMJJa/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1y-6Ypwz18W6ilvReRiFsKgVouvgZGKta/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1bg6kf1bXZyrXWTVJcGOkcX__JGBbfrQp/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1mHiRAVNMGmHUHYZWEFYBIRfFgOvgpfLO/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1dYp2hXE6c27O_hrs84D5bS9o8DmJogLL/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1WM47CAbhUCMHsCLfowlgSbXjZWkpvHia/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true"
+            ];
+        
+        for (var i = 0; i <= titlemagistr.length-1; i++) {
+          document.getElementById("trmagistr").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titlemagistr[i]+"</td><td><a href=\""+linkmagistr[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">PhD dissertatsiyalar</button>
+    <div class="panel">
+      <table id="trphd">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titlephd = [
+            "олий таълим муассасалари талабалари психологик саломатлигини таъминлашнинг психологик-педагогик омиллари",
+            "19.00.06 ўсмирларда когнитив услуб ривожланишининг психологик хусусиятлари",
+            "19.00.05 ҳомиладорлик даврида эмоционал ҳолатлар намоён этилишининг ижтимоий-психологик хусусиятлари",
+            "19.00.05  спортчи ва мураббийлар ўртасидаги шахслараро муносабатлар шаклланишининг ижтимоий-психологик омиллари",
+            "19.00.05  педагогика мутахассислиги талабаларининг касбий шаклланишини оптималлаштиришнинг",
+            "19.00.01 PhD БЎЛAЖAК OФИЦЕPЛAPДA ЭМOЦИOНAЛ ИНТЕЛЛЕКТ PИВOЖЛAНИШИНИНГ ПСИХOЛOГИК ЖИҲAТЛAPИ",
+            "19.00.01 DSc ШAXCДA ЭКOЛOГИК OНГ ШAКЛЛAНИШИНИНГ ПCИXOЛOГИК МEXAНИЗМЛAPИ",
+            "19.00.01 шaxcдa экoлoгик oнг шaкллaнишининг пcиxoлoгик мexaнизмлapи",
+            "19.00.01  шaxcдa экoлoгик oнг шaкллaнишининг пcиxoлoгик мexaнизмлap",
+            "19.00.01  бўлaжaк oфицеpлapдa эмoциoнaл интеллект pивoжлaнишининг",
+            "19.00.01  бўлaжaк oфицеpлapдa эмoциoнaл интеллект pивoжлaнишининг психoлoгик жиҳaтлapи",
+            "13.00.06  таълим жараёнларининг ахборот-методик таъминотини амалга оширишнинг портал технологиялари",
+            "13.00.06  рақамли ресурсларни моделлаштириш асосида талабаларнинг ахборот компетентлигини ривожлантириш",
+            "13.00.06  масофавий таълим жараёнларини рақамли технологиялар асосида индивидуаллаштириш методика",
+            "13.00.02 PhD ИНТЕГРАТИВ ЁНДАШУВ АСОСИДА БЎЛАЖАК ТЕХНОЛОГИК ТАЪЛИМ ЎҚИТУВЧИЛАРИНИ МАХСУС КОМПЕТЕНЦИЯЛАРИНИ ШАКЛЛАНТИРИШ МЕТОДИКАСИ",
+            "13.00.02 PhD БОШЛАНҒИЧ СИНФ ЎҚУВЧИЛАРИНИНГ ЎЗБЕК ТИЛИДАН БОҒЛАНИШЛИ НУТҚИНИ РИВОЖЛАНТИРИШ МЕТОДИКАСИ (ТАЪЛИМ ҚОРАҚАЛПОҚ ТИЛИДА ОЛИБ БОРИЛАДИГАН МАКТАБЛАР МИСОЛИДА)",
+            "13.00.02 интегратив ёндашув асосида бўлажак технологик таълим ўқитувчиларини махсус",
+            "13.00.02 бошланғич синф ўқувчиларининг ўзбек тилидан боғланишли нутқини ривожлантириш методикаси",
+            "13.00.02 Автореферат ИНТЕГРАТИВ ЁНДАШУВ АСОСИДА БЎЛАЖАК ТЕХНОЛОГИК ТАЪЛИМ ЎҚИТУВЧИЛАРИНИ",
+            "13.00.02  умумтаълим мактаби физика ўқитувчилари масофавий малака оширишларининг илмий-методик асосларини",
+            "13.00.02  стриминг технологиялари асосида талабаларнинг фанга оид компетенцияларини",
+            "13.00.02  стриминг технологиялари асосида талабаларнинг фанга оид компетенцияларини ривожлантириш",
+            "13.00.02  интегратив ёндашув асосида бўлажак технологик таълим ўқитувчилари",
+            "13.00.02  бошланғич синф ўқувчиларининг ўзбек тилидан боғланишли нутқини ривожлантириш",
+            "13.00.01-oila va maktab hamkorligi asosida o‘smir yoshidagi o‘quvchilarning kommunikativ kompetentligini rivojlantirish АВТОРЕФЕРАТ_09_11_2023 (4)",
+            "13.00.01 oлий тaълим муaccacaлaри тaлaбaлaрини кacбгa йўнaлтириб ўқитишдa кoммуникaтив кoмпeтeнциялaрини ривoжлaнтириш тexнoлoгияcи",
+            "13.00.01 clil texhoлoгияcиасосида бўлажак муҳандис-технологларнинг касбий мулоқот компетенциясини ривожлантириш",
+            "13.00.01 ўрта осиё аёллари таълим-тарбия тизими тарихий тараққиёти",
+            "13.00.01 ўқувчиларни оммавий спорт соғломлаштириш жараёнига тайёрлашнинг педагогик тизимини такомиллаштириш",
+            "13.00.01 тexникa oлий тaълим муaccacaлaридa тaлaбaлaрнинг ижoдий фaoллигини ривoжлaнтириш",
+            "13.00.01 таълим субъектлари орасида ихтилоф ва",
+            "13.00.01 талабаларда етакчилик фаолиятини ривожлантиришнинг педагогик имкониятлари",
+            "13.00.01 субъектли-ахлоқий ёндашув асосида ўқувчиларнинг ҳуқуқий  иммунитетини  ривожлантир",
+            "13.00.01 совершенствование технологии акмелингвистической компетентности у студентов высшего медицинского образования",
+            "13.00.01 бўлажак бошлаланғич синф ўқитувчиларининг ўқув-билиш фаолиятини ривожлантириш"
+          ];
+          const linkphd = [
+            "https://docs.google.com/document/d/1UofZ15ASmP7yoYAeoq41eVDkE9PcreGU/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1xRVLO0H7BOJVvUOemmtH64ZbOZvY2KUb/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1wPAGqLT-pGbzEW19T3Vianpi4w3psbda/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1diicLswwzwlfD19YKWqfCbtkh6M7xTOY/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1_SxHLTgczU7ytrSFnCqwBDGw7IY_qfwj/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Ykrvrxl9t2kcfbMzDunme2JdCcx7_d8y/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/14YI9Eh7bKyhlmZGeacgN_WLd-FzN3wVR/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1BdOaXnSdAxGSjuqQoLns09hZTOvekkb-/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1RXVnByjTKdQwSkmhzYT6grjwCGjPKbO_/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1nJcUXjKHOlUe4IqaVUNLzcBnD2TdfOEq/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1eryW7xtzNuV-Lf65N7Zr_c6XU3zOHt0q/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1LI1MdFScoQUy6mwl31p88-k79IaS45AZ/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1kofBDn4hD7k0_hXrx7fgevLs155KJvlU/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1GQ-tLQM4OISeRvo0Qib982nXz6HfLlHr/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1x9rrt2vTumzWgygZgQa_kJR4GUF6PMl4/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/18XhGxUW74HgBIXsMjeNHdtwHUJ3-ul_W/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1hC-HAzmKiU-e2V9d-pjrHxigCqwYxWKC/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1-AMB05KGSVxtmICN7pFi86B9-d-JeVJT/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Pt2EPMElyR6iIAGFVPa5Od62cVFV4eJz/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1HdGN6h6NGDCHXWqUToUv9sSx3svah5G9/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1vNnL4CxDpeZALqaLPagLd_GsepdZ3NFD/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1abu6gxT6Zb9P0NgVLU3vP1JRViopXOPV/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1sTAmdhqd-aGaNk6OaPbcvISZ9nfrYfG_/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1JKl7ZkPyp6macmqmYeWrb9kYg0jTRa8z/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1nXjz4IaWSgYMM2mt0D4-X0Z2F1oCrJWe/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Vyfvzpd3YmdPr6epQvmQJKyDMn-3jdrK/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/14PhAJXs8KaioigB47Y7g3mvtcJhuak33/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Moa-g2ySY-zQyYHrFDveI-HzVLpiDB61/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1kMXi4XHa3oPY2CSM66NlwwL1G2gD4cR1/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1k6rNgaeYKfwqd6UVPMJSaIlQW5N7RwfJ/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1O7m76oZ3yRM1KBquVUGJH21y79thjuAr/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1CZtxxgcZQL-sTj2pQaeLsyWRvDl4b2nd/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1ron396Lnjtxx9gDEtJmVaAbb8zFshU19/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1HISpMAA7paR5sBaGz1xQbcKq-Ic4sh9u/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1rOn5mhxbErwag5rCtS1K-RYKiYg-PCBe/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true"
+            ];
+        
+        for (var i = 0; i <= titlephd.length-1; i++) {
+          document.getElementById("trphd").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titlephd[i]+"</td><td><a href=\""+linkphd[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Individual loyiha ishlari</button>
+    <div class="panel">
+      <table id="trindividual">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titleindividual = [
+          "Xodimlar monitoringi uchun GPS asosidagi mobil ilova yaratish",
+          "Virtual reallikOnlayn doʻkonlar uchun virtual xarid qilish tizimi",
+          "Video darslarni o‘tkazish uchun onlayn dars platformasini yaratish va boshqarish tizimini",
+          "Talabalar uchun kun tartibi  va vaqtni boshqarish ilovasi",
+          "SHAHAR INFRATUZILMASIDA AQLLI YORITISH TIZIMINI LOYIHALASH",
+          "ovoz orqali buyruqlarni aniqlash va bajarishga mo‘ljallangan sun’iy intlekt tizimi",
+          "Onlayn do'kon uchun veb-sayt ishlab chiqish",
+          "Murojaatchi mobil ilovasini loyihalash",
+          "MTT(Maktabgacha ta’lim tashkiloti) Web-sayt yaratish",
+          "Misol uchun, atrof muhitni  muhofaza qilish yoki sog‘liqni saqlashni qo‘llab-quvvatlashga qaratilgan mobil ilova ishlab chiqish",
+          "Matnni shifrlash ilovasi",
+          "Matematik Masalalarni Osonlashtiruvchi Ilova",
+          "Mahalliy biznes uchun bulutga asoslangan hisoblash tizimi yaratish",
+          "Internet brauzerlarini bloklash tizimi",
+          "Aqlli Irrigatsiya Tizimi",
+          "Aqilliy uy tizimi uchun masofadan boshqarish dasturi",
+          "Aqilli avtomobil boshqaruvi tizimi (masaofadan boshqarish va monitoring)"  
+          ];
+          const linkindividual = [
+            "https://docs.google.com/document/d/1wNQgXRbjtWKthjudefT2kcXDATmV3TcF/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://drive.google.com/file/d/1wyql4VPZIOKcnUavCkYfCvIZm0tHPT0I/view?usp=drive_link",
+            "https://docs.google.com/document/d/1v7oNNro-RWbYSzJvzhq23N4wmt7LlVcV/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1kyT5bWR500HocDIEH7QlpsOxjJNwu-_J/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1ISy91hEYCF9G4ejvfqPFL_IqepXNfoRw/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://drive.google.com/file/d/1D5-qTktUmDkJgdcJ_TGi6eoAVIkbHlP7/view?usp=drive_link",
+            "https://drive.google.com/file/d/1vEmot4LztutmA3SdNgEr_y4b5FjEHIcp/view?usp=drive_link",
+            "https://docs.google.com/document/d/1XcyQ_osUcIniaYgSh0AY-mWH9nqcaIIn/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1-UQYXI3jKcxVr396Vk2E4K_TDhh3RPjZ/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://drive.google.com/file/d/1wFUsolaGouYTntxg7t59Ha9U2vv612ke/view?usp=drive_link",
+            "https://drive.google.com/file/d/1jgIuHMJp-NEYmDmmUvZzW8noZMUGUHop/view?usp=drive_link",
+            "https://drive.google.com/file/d/13WMf0zMwYX4mk08PR_w6FV3wdSdtUTCc/view?usp=drive_link",
+            "https://docs.google.com/document/d/17Sst0EsFT2xg7_5tYZXz5jcoONulspyD/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://drive.google.com/file/d/10uz8-iYgLhohORv4dMTS_G2apQfJDNgh/view?usp=drive_link",
+            "https://docs.google.com/document/d/1R2p6ph5M2_urCGr2akTDKAtvXDsTkR_r/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1Uv4QjYGrDmAchLFIJqB7Gx23DyqxaW4x/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true",
+            "https://docs.google.com/document/d/1wSB8INSvYPrLaKLyd3SxMP42xpIrKNQA/edit?usp=drive_link&ouid=107323747822346860775&rtpof=true&sd=true"
+          ];
+        
+        for (var i = 0; i <= titleindividual.length-1; i++) {
+          document.getElementById("trindividual").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titleindividual[i]+"</td><td><a href=\""+linkindividual[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <center> <h2>Xorijiy manbalar</h2> </center> <hr>
+    
+    <button class="accordion">Maqolalar</button>
+    <div class="panel">
+      <table id="trmaqola">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titlemaqola = [
+            "The relationship between technological pedagogical content knowledge and belief among preservice mathematics teachers",
+            "The Emergence of Loving Pedagogy in the L2 Affective Domain How Affective Pedagogy",
+            "Study of rheological behaviour of wines",
+            "Preservice teachers’ pedagogical and psychological knowledge Structure and learning opportunities",
+            "Key Concepts in Developmental Psychology and Science Pedagogy Help Undergraduates in High School Science Outreach",
+            "How do structured pedagogy programmes affect reading instruction in African early grade classrooms",
+            "Effects of pedagogical intervention on Chinese EFL learners’ use of motivational regulation strategies and oral English proficiency improvement"
+          ];
+          const linkmaqola = [
+            "https://drive.google.com/file/d/1C7_yHAgk-RYGVltsq-aW045I6Jxdsyhr/view?usp=drive_link",
+            "https://drive.google.com/file/d/1Wz3AT14x6eWhyTcnyRv32PkXrRSzO3Vb/view?usp=drive_link",
+            "https://drive.google.com/file/d/13hcFIRlwzosLu5ORO6kCLuZ3BePgqxMQ/view?usp=drive_link",
+            "https://drive.google.com/file/d/1mS6Od7KCCxnq9wHctQcU-DpeC9g1KuG1/view?usp=drive_link",
+            "https://drive.google.com/file/d/13JHKCuFYDc0cAFtFF2X9KzGX9Cs-31IZ/view?usp=drive_link",
+            "https://drive.google.com/file/d/1wYXP-fMok01uFL0wQDHsez5mEyn_fPTw/view?usp=drive_link",
+            "https://drive.google.com/file/d/1uzSBesONT7ExZfUIabAMmZD0YBdyRbcd/view?usp=drive_link"            
+          ];
+        
+        for (var i = 0; i <= titlemaqola.length-1; i++) {
+          document.getElementById("trmaqola").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titlemaqola[i]+"</td><td><a href=\""+linkmaqola[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Avtoreferat</button>
+    <div class="panel">
+      <table id="travto">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titleavto = [
+            "THE DEVELOPMENT OF SOCIAL COMPETENCE OF ADOLESCENTS IN THE EDUCATIONAL ENVIRONMENT",
+            "ФОНЕТИЧЕСКИЙ МЕТОД В ФОРМИРОВАНИИ ВОКАЛЬНО-АРТИКУЛЯЦИОННЫХ НАВЫКОВ У УЧАЩИХСЯ МЛАДШИХ КЛАССОВ",
+            "РАЗВИТИЕ ЛИЧНОСТНЫХ ОБРАЗОВАТЕЛЬНЫХ РЕЗУЛЬТАТОВ ОБУЧАЮЩИХСЯ ОСНОВНОЙ ШКОЛЫ СРЕДСТВАМИ ФОРМИРУЮЩЕГО ОЦЕНИВАНИЯ",
+            "ОРГАНИЗАЦИОННО-ПЕДАГОГИЧЕСКИЕ УСЛОВИЯ ПРОФЕССИОНАЛЬНОГО"
+          ];
+          const linkavto = [
+            "https://drive.google.com/file/d/1Qs-froajPlfaAhO9jL3CKEIyfaPRoWP9/view?usp=drive_link",
+            "https://drive.google.com/file/d/15qfWzJ0LEh-nA0GR-awvqQMoh-Dms0gR/view?usp=drive_link",
+            "https://drive.google.com/file/d/1EhrnKjMKhLbQfRF5OrRRTkX7NZBajJd_/view?usp=drive_link",
+            "https://drive.google.com/file/d/19TDZsGondmxEG7AznJqsvt_YNEfzqWkW/view?usp=drive_link"
+          ];
+        
+        for (var i = 0; i <= titleavto.length-1; i++) {
+          document.getElementById("travto").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titleavto[i]+"</td><td><a href=\""+linkavto[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Kitoblar</button>
+    <div class="panel">
+      <table id="trkitob">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titlekitob = [
+            "Teaching_in_a_Digital_Age_Second_Edition",
+            "Teaching Methods & Practices",
+            "Pedagogical Book on Educational Psychology",
+            "Fundamental_Pedagogy",
+            "Educational_Theory_in_the_21st_Century",
+            "Educational_Learning_Theories_2nd_Edition"
+          ];
+          const linkkitob = [
+            "https://drive.google.com/file/d/1D_7aS9JUXw5CLLblC75zbqNP8OYMyEMJ/view?usp=drive_link",
+            "https://drive.google.com/file/d/164jjeC151HUzcD411uFtlG82OfyvPLqG/view?usp=drive_link",
+            "https://drive.google.com/file/d/1xF_B9HNTNSkvy4YdKAMvtBuv8WdYRkU6/view?usp=drive_link",
+            "https://drive.google.com/file/d/1RuHGxAe4iNUrKV0g-8gAqiBmuv0QBL6y/view?usp=drive_link",
+            "https://drive.google.com/file/d/1RFivpa0Wz_SQFrzhaA-1Yv5l4R3FBvUl/view?usp=drive_link",
+            "https://drive.google.com/file/d/1VqroNrj6DIdX_xWlexlclyqRBvdQJCa8/view?usp=drive_link"
+          ];
+        
+        for (var i = 0; i <= titlekitob.length-1; i++) {
+          document.getElementById("trkitob").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titlekitob[i]+"</td><td><a href=\""+linkkitob[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Dissertatsiyalar</button>
+    <div class="panel">
+      <table id="trdiss">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titlediss = [
+            "Working Memory and Flight Control A 5D Multiple Resource Theory Perspective",
+            "UNOBTRUSIVE OBSERVATIONS IN THE DEEP SEA",
+            "Trauma-related Distress and Growth A study of Pregnant and Post-Partum Women in Residential Mental Health and Substance Use Treatment",
+            "TRANSFORMATIONAL LEADERSHIP, PERCEIVED SUPPORT, ORGANIZATIONAL COMMITMENT, AND UNION CITIZENSHIP BEHAVIOR THE EFFECT OF CULTURAL DIVERSITY",
+            "The Impact of Technology Enhanced Learning on Pedagogy A The Impact of Technology Enhanced Learning on Pedagogy A Case Study",
+            "THE IMPACT OF 21ST-CENTURY TECHNOLOGY TEACHING ON SOCIO-ECONOMICALLY CHALLENGED STUDENTS IN PUBLIC HIGH SCHOOLS A PHENOMENOLOGICAL STUDY",
+            "TEACHER SELF-EFFICACY COMMON CORE STATE STANDARDS WITHIN A 21ST CENTURY SKILLS FRAMEWORK",
+            "Stand level growth and survival equations for cutover sites loblolly pine plantations in the mid-Gulf region of southern United States",
+            "MOBILIZING FOR THE CAUSE GRIEVANCE EVALUATIONS IN SOCIAL MOVEMENTS",
+            "Mining and Understanding Issue Links Towards a Better Issue Management",
+            "MEXICAN-HERITAGE CHILDREN’S CULTURAL PATTERNS IN COLLABORATION AND COMMUNICATION WHILE PLAYING A COMPUTERIZED VIDEOGAME",
+            "Low-Mass Stars and Their Companions",
+            "INTERACTIVE TEXTBOOKS A STUDY ON THE EFFECTS ON LEARNING GAINS AND COURSE GRADES AMONG COMMUNITY COLLEGE MINORITY STUDENTS",
+            "INFLUENCE OF TECHNOLOGY ON ADOLESCENT DEVELOPMENT AND SPIRITUAL FORMATION",
+            "Implementing_Meaningful_And_Sustainable_Project_Based_Learning_Pe",
+            "Humor-Related Social Exchanges and Mental Health in Assisted Living Residents",
+            "Humor Me Using Humor Writing to Teach First-Year Composition Students Rhetoric and Composition",
+            "How_Ideology_And_Pedagogy_Impact_Technology_Adoption_In_The_Class",
+            "God’s Own Blacksmiths working with Keralan blacksmiths to investigate microstructural analysis",
+            "Galaxy Evolution Insights from Spectral Modeling of Large Data Sets from the Sloan Digital Sky Survey",
+            "FORENSIC SCIENCE COURSE STUDENT EFFICACY, TASK VALUE, AND SENSE OF COMMUNITY COMPARING TRADITIONAL AND VIRTUAL CLASSROOM DESIGNS",
+            "FACTORS INFLUENCING TEACHERS‘ TECHNOLOGY SELF-EFFICACY A CASE STUDY",
+            "EXPLORING EFFECTS OF PARENT-CHILD INTERACTION THERAPY ON CHRONIC INFLAMMATION IN CHILD WELFARE-INVOLVED PARENTS",
+            "EMPIRICAL VALIDATION OF A MODEL OF SOCIAL COMPETENCE AND AGGRESSION FOR ADOLESCENTS",
+            "Discovering the Pedagogy and Secrets of Gamification and Game-Based Learning Applied to the Music Theory Classroom",
+            "Designing Customizable Smart Interfaces to Support People with Cognitive Disabilities in Daily Activities",
+            "CRITICAL THINKING SKILLS AND INFORMATION LITERACY SKILLS DISCERNING ONLINE INFORMATION AMONG HIGH SCHOOL STUDENTS",
+            "CHALLENGING THE GIFTED LEARNER VIRTUALLY A PHENOMENOLOGICAL STUDY",
+            "Best_Practices_In_Online_Pedagogy_A_Pearson_Correlation_Analysis",
+            "ASYNCHRONOUS ONLINE LEARNING MOTIVATION EXPERIENCES FOR COMMUNITY COLLEGE DEGREE-SEEKING NON-TRADITIONAL ADULT LEARNERS A QUALITATIVE STUDY",
+            "AN INVESTIGATION OF THE VARIABLES THAT PREDICT TEACHER E-LEARNING ACCEPTANCE",
+            "AN EXPLORATORY CASE STUDY OF STUDENT GRIT WITH EDUCATIONAL TECHNOLOGY IN LEARNING ENVIRONMENTS",
+            "ACADEMY OF READING® IMPACT ON STUDENT ACHIEVEMENT IN EXTENDED LEARNING PROGRAM",
+            "A PHENOMENOLOGICAL STUDY OF THE HIGH-TECH, HIGH-TOUCH PASTOR MAXIMIZING PERSONAL MINISTRY IN A DIGITAL AGE",
+            "A Brain-Based Approach To Educational Pedagogy",
+            "Развитие инновационных компаний при высших учебных заведениях",
+            "ПЕДАГОГИЧЕСКИЕ УСЛОВИЯ ФОРМИРОВАНИЯ ЭТНОКУЛЬТУРНОЙ КОМПЕТЕНЦИИ У СТУДЕНТОВ ВУЗА",
+            "Использование информационных технологий при подготовке учащегося"
+          ];
+          const linkdiss = [
+            "https://drive.google.com/file/d/1zEXEZy95YQV2NSj8oSufwnqAH-pOTeDp/view?usp=drive_link",
+            "https://drive.google.com/file/d/1Soy24PFUqXEEABd7rY5AlQNEeE95eSoW/view?usp=drive_link",
+            "https://drive.google.com/file/d/1dUv6aMhS0UhapPuTlG4uKBP1sEclzyQ6/view?usp=drive_link",
+            "https://drive.google.com/file/d/1PyuMPjroUtKpNVcqK09vLDq1wa_jFXx6/view?usp=drive_link",
+            "https://drive.google.com/file/d/1smWeyA6bGCtTQ1vbHhzl1zeqoq-cSn9D/view?usp=drive_link",
+            "https://drive.google.com/file/d/19M93AmQRRBwJIPbi5-_5ye7FXaPyUZKr/view?usp=drive_link",
+            "https://drive.google.com/file/d/1S-7-FEEsMKvtD-TPHxqM4UeFUE-sUUQv/view?usp=drive_link",
+            "https://drive.google.com/file/d/15LjS9r7SQNok87ZCkp4pVfjyqP5d3Gjk/view?usp=drive_link",
+            "https://drive.google.com/file/d/1dVRzSQDfkOjFMkd5gbu-C6iJmB5t9fF-/view?usp=drive_link",
+            "https://drive.google.com/file/d/1MLaX-irCwEm2EQWcvrtsbApgAIdFPTE2/view?usp=drive_link",
+            "https://drive.google.com/file/d/1YiXqc7oBVr9u-vFVt94Ye0zHdjl_Lb9L/view?usp=drive_link",
+            "https://drive.google.com/file/d/1LuEuTvD6zktMcwBMgY4IkrgvfM-fAtU4/view?usp=drive_link",
+            "https://drive.google.com/file/d/1tqaTnRygLA9D-JwwgMveZTEQegnReswt/view?usp=drive_link",
+            "https://drive.google.com/file/d/1DHopM1ILeyYD5K4XhInwhKUr_Pfe4n4E/view?usp=drive_link",
+            "https://drive.google.com/file/d/1xA3k9iRlFZ0DOIc-d5L6xUsp6efHyMWL/view?usp=drive_link",
+            "https://drive.google.com/file/d/1F20K_78uQMdUEU8ImxLf-s-GJ8d8xWEk/view?usp=drive_link",
+            "https://drive.google.com/file/d/1ludVh5bvnb2cegu9J67ceY9zqgaEiXGx/view?usp=drive_link",
+            "https://drive.google.com/file/d/19Q4SmSGLGtlSAl6HhyvbEcrjIWDjl_E3/view?usp=drive_link",
+            "https://drive.google.com/file/d/1jz9ZnCV3WMDHhmfm0z1Fgt4bMGT0B6Ds/view?usp=drive_link",
+            "https://drive.google.com/file/d/1sUY2cye6T5W4vaWMtaE4GqQnHr90OMp3/view?usp=drive_link",
+            "https://drive.google.com/file/d/1v0dxDMB7mYODk5hyIQZVj8laR3hgYhen/view?usp=drive_link",
+            "https://drive.google.com/file/d/1omqFoetkiKQ8pq4cQNrwk1pobUhuDqSL/view?usp=drive_link",
+            "https://drive.google.com/file/d/11KV9XTMOvMrHqitAPU9RbcdsT81zOH7z/view?usp=drive_link",
+            "https://drive.google.com/file/d/1EYP3q9BCBxnu2PoB8Nfzjd1yio3cOe4T/view?usp=drive_link",
+            "https://drive.google.com/file/d/1MXLJD9ZzQfnU88ws4-6ImVIYAowZLIAR/view?usp=drive_link",
+            "https://drive.google.com/file/d/1E1wddcZmIBre2WzwWeyUgMWRa5QDQMeE/view?usp=drive_link",
+            "https://drive.google.com/file/d/1FRcEYO39ual5jMYt_EaFlL3yeNOxUg3z/view?usp=drive_link",
+            "https://drive.google.com/file/d/1Oxf183v0pltSqrqspznXhHp0Kq6twJaE/view?usp=drive_link",
+            "https://drive.google.com/file/d/1W7MwjgL3PGOhhfTTKy_3Q7sSrRr0yHYj/view?usp=drive_link",
+            "https://drive.google.com/file/d/1og8XFSQytStsKIz1BKwOxFwYuQyE4nqH/view?usp=drive_link",
+            "https://drive.google.com/file/d/10CW6ssHCaBOpuW8LK2RZ_eYpHYyzwxhA/view?usp=drive_link",
+            "https://drive.google.com/file/d/1SjeR_evgXtMqxJxhFX-b-SU-neXClIbO/view?usp=drive_link",
+            "https://drive.google.com/file/d/1fczqS6aVPohWLgxXdajEjZ7Lt4CtIXQr/view?usp=drive_link",
+            "https://drive.google.com/file/d/16qdDJChOcqg63joKdklubhTlzsYFjiLB/view?usp=drive_link",
+            "https://drive.google.com/file/d/1at3NGCVsLoGQQ8drb17JYuj9tFox4Fip/view?usp=drive_link",
+            "https://drive.google.com/file/d/1TPwdirloO2RBSqEiGjU_aujDuhOdoB4p/view?usp=drive_link",
+            "https://drive.google.com/file/d/12RvVZY-yoTH8kLP-_NXd6zPtmy-Wdmt6/view?usp=drive_link",
+            "https://drive.google.com/file/d/1Y_sAUms3yNiSJpzQ-ovCEM3rtCqvxJEu/view?usp=drive_link"
+          ];
+        
+        for (var i = 0; i <= titlediss.length-1; i++) {
+          document.getElementById("trdiss").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titlediss[i]+"</td><td><a href=\""+linkdiss[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Magistr dissertatsiyalar</button>
+    <div class="panel">
+      <table id="trdisschet">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titledisschet = [
+            "ПІДГОТОВКА ГРАВЦІВ В СТУДЕНТСЬКИХ БАСКЕТБОЛЬНИХ КОМАНДАХ З АКЦЕНТОМ НА ЗАСТОСУВАННІ ТАКТИЧНИХ ВПРАВ",
+            "ПЕДАГОГІЧНІ ЗАСАДИ РОБОТИ З ІНТЕЛЕКТУАЛЬНО",
+            "Особенности мотивации учебной деятельности студентов",
+            "Методика преподавания курса «Природопользование в СУЗах»"   
+          ];
+          const linkdisschet = [
+            "https://drive.google.com/file/d/1059JiaptASIYCDJRA37k8vWpq-wzHUX-/view?usp=drive_link",
+            "https://drive.google.com/file/d/1mq59NoQ9J-YjAdZ2S9bjWITbQP56lQud/view?usp=drive_link",
+            "https://drive.google.com/file/d/1dQqYoVsNx_Y9JMSQ9b_72nW7FNByBxuL/view?usp=drive_link",
+            "https://drive.google.com/file/d/1xaDwdPSHvgceQ8j1kw6sU9G9bO5CAHkc/view?usp=drive_link"
+          ];
+        
+        for (var i = 0; i <= titledisschet.length-1; i++) {
+          document.getElementById("trdisschet").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titledisschet[i]+"</td><td><a href=\""+linkdisschet[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+    <button class="accordion">Monografiya</button>
+    <div class="panel">
+      <table id="trmono">
+        <tr>
+          <th>No</th>
+          <th>Nomi</th>
+          <th>Ko'rish va yuklash</th>
+        </tr>        
+        <script>
+          const titlemono = [
+            "ТЕОРЕТИЧЕСКИЕ И ПРАКТИЧЕСКИЕ АСПЕКТЫ ПЕДАГОГИКИ И ПСИХОЛОГИИ"
+          ];
+          const linkmono = [
+            "https://drive.google.com/file/d/1yxfSZcawFj7q9o7irJlMNAZZhjtARHGI/view?usp=drive_link"
+          ];
+        
+        for (var i = 0; i <= titlemono.length-1; i++) {
+          document.getElementById("trmono").innerHTML += "<tr><td>"+(i+1)+"</td><td>"+titlemono[i]+"</td><td><a href=\""+linkmono[i]+"\">Ko'rish</a></td></tr>"
+        }
+
+        </script>                
+        
+      </table>
+    </div>
+
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner"></div>
+        </div>
+        <!-- Spinner End -->
+
+      </div>
+
+
+    <!-- Full Screen Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content" style="background: rgba(9, 30, 62, .7);">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn bg-white btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center justify-content-center">
+                    <div class="input-group" style="max-width: 600px;">
+                        <input type="text" class="form-control bg-transparent border-primary p-3" placeholder="Type search keyword">
+                        <button class="btn btn-primary px-4"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Search End -->
+
+  
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+     <script>
+        var acc = document.getElementsByClassName("accordion");
+        var i;
+
+        for (i = 0; i < acc.length; i++) {
+          acc[i].addEventListener("click", function() {
+            this.classList.toggle("active");
+            var panel = this.nextElementSibling;
+            if (panel.style.display === "block") {
+              panel.style.display = "none";
+            } else {
+              panel.style.display = "block";
+            }
+          });
+        }
+</script>
+</body>
+
+</html>

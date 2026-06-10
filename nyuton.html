@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Learn programming</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/katex.min.css" integrity="sha384-D+9gmBxUQogRLqvARvNLmA9hS2x//eK1FhVb9PiU86gmcrBrJAQT8okdJ4LMp2uv" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-8">
+                    <!-- Blog Detail Start -->
+                    <div class="mb-5">
+                        <img class="img-fluid w-100 rounded mb-5" src="img/blog-1.jpg" alt="">
+                        <h1 class="mb-4">Nyuton (urinmalar) usuli</h1>
+                        <p>
+                            <h5 align="justify"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nyuton usuli, shuningdek, tangens usuli sifatida ham tanilgan, nochiziq tenglamalarni echishning raqamli usuli. Bu tenglamaning ildizini topish uchun iterativ jarayondan foydalanadi. <br>
+                                x<sub>k+1</sub>=x<sub>k</sub> \(\frac {f(x_k)}{f'(x_k)}\) <br>
+                                <center><img src="img/nyuton1.jpg"><br>7-rasm. Nyuton usuli uchun grafik.</center><br>
+                                f(x) = 0 tenglamani yechishning Nyuton usuli bosqichlari: <br>
+                                1. Dastlabki taxminiy x₀ ni tanlang. <br>
+                                2. f(x₀) funksiyaning qiymati va uning x₀ nuqtadagi hosilasi f'(x₀) topilsin. <br>
+                                3. x₁ = x₀ - f(x₀)/f'(x₀) formulasidan foydalanib, x₁ ning navbatdagi yaqinligini toping. <br>
+                                4. Kerakli aniqlikka yoki maksimal takrorlash soniga erishilgunga qadar x₀ ni x₁ bilan almashtirib, ushbu bosqichni takrorlang. <br>
+                                <b>1. Matematik tavsifi: </b>
+                                Nyuton usuli funktsiyaning nollarini (funktsiya nolga teng bo'lgan nuqtalarni) topish uchun ishlatiladi. <br>
+                                Bu x<sup>2</sup> - 4x + 3.6 = 0 tenglamani Nyuton usulida yechish uchun quyidagi amallarni bajarish kerak: <br>
+                                1. Funktsiyaning hosilasini toping: f'(x) = 2x - 4.
+                                2. Dastlabki taxminni tanlang x<sub>0</sub> (ildiz yaqinidagi istalgan raqam). <br>
+                                3. Nyutonning iterativ usuli formulasidan foydalanib, quyidagi x<sub>k</sub> qiymatlarini toping: <br>
+                                \(x_k = x_(k-1) - f(x_(k-1))/f'(x_(k-1))\) <br>
+                                4. Olingan x<sub>k</sub> qiymati belgilangan aniqlik bilan ildizga yaqin bo'lguncha 3-bosqichni takrorlang. <br>
+                                Masalan, dastlabki taxmin x<sub>0</sub> = 1 bo'lsin.
+                                Birinchi x1 yaqinligini hisoblaymiz: <br>
+                                x1 = x0 - (x0<sup>2</sup> - 4x0 + 3,6)/(2x0 - 4) <br>
+                                x1 = 1 - (1<sup>2</sup> - 4*1 + 3,6)/(2*1 - 4) <br>
+                                x1 = 1 - (1 - 4 + 3,6)/(2 - 4) <br>
+                                x1 = 1 - (0,6)/(-2) <br>
+                                x1 = 1 + 0,3 <br>
+                                x1 = 1,3 <br>
+                                Formuladan foydalangan holda hisoblashlarni davom ettirib, biz yaqinlashishlar ketma-ketligini olamiz: <br>
+                                x2 = 1,1666667 <br>
+                                x3 = 1,1666667 <br>
+                                x4 = 1,1666667 <br>
+                                Shunday qilib, Nyuton usulida topilgan x<sup>2</sup> - 4x + 3,6 = 0 tenglamaning ildizi taxminan x ≈ 1,1666667 ga teng. <br>
+                                <b>2.   Algoritmi qurish va dasturini tuzish </b> <br>
+
+                                <div class="container-wrapper-genially" style="position: relative; min-height: 400px; max-width: 100%;"><video class="loader-genially" autoplay="autoplay" loop="loop" playsinline="playsInline" muted="muted" style="position: absolute;top: 45%;left: 50%;transform: translate(-50%, -50%);width: 80px;height: 80px;margin-bottom: 10%"><source src="https://static.genially.com/resources/loader-default-rebranding.mp4" type="video/mp4" />Your browser does not support the video tag.</video><div id="67ad98bfa30c839fd5545bcd" class="genially-embed" style="margin: 0px auto; position: relative; height: auto; width: 100%;"></div></div><script>(function (d) { var js, id = "genially-embed-js", ref = d.getElementsByTagName("script")[0]; if (d.getElementById(id)) { return; } js = d.createElement("script"); js.id = id; js.async = true; js.src = "https://view.genially.com/static/embed/embed.js"; ref.parentNode.insertBefore(js, ref); }(document));</script>
+
+
+
+
+
+
+                                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+                                
+                            </h5> <br>
+                           
+                        </p>
+                    </div>
+                    <!-- Blog Detail End -->
+    
+                   
+                </div>
+    
+                <!-- Sidebar Start -->
+                <div class="col-lg-4">
+                   
+    
+                    <!-- Category Start -->
+                    <div class="mb-5 wow slideInUp" data-wow-delay="0.1s">
+                        <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                            <h3 class="mb-0">Kategoriyalar</h3>
+                        </div>
+                        <div class="link-animated d-flex flex-column justify-content-start">
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Oddiy iteratsiya usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Nyuton (urinmalar) usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Vatarlar usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Algoritmik usul</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Kesmani teng 2 ga bo‘lish usuli</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Kombinatsiyalangan usul</a>
+                            <a class="h5 fw-semi-bold bg-light rounded py-2 px-3 mb-2" href="#"><i class="bi bi-arrow-right me-2"></i>Boshqa usullar</a>
+                        </div>
+                    </div>
+                    <!-- Category End -->
+    
+                    
+                </div>
+                <!-- Sidebar End -->
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+  
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <!-- The loading of KaTeX is deferred to speed up page rendering -->
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/katex.min.js" integrity="sha384-483A6DwYfKeDa0Q52fJmxFXkcPCFfnXMoXblOkJ4JcA8zATN6Tm78UNL72AKk+0O" crossorigin="anonymous"></script>
+
+    <!-- To automatically render math in text elements, include the auto-render extension: -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.10.0-rc.1/dist/contrib/auto-render.min.js" integrity="sha384-yACMu8JWxKzSp/C1YV86pzGiQ/l1YUfE8oPuahJQxzehAjEt2GiQuy/BIvl9KyeF" crossorigin="anonymous"
+        onload="renderMathInElement(document.body);"></script>
+</body>
+
+</html>
