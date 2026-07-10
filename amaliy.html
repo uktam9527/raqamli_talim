@@ -70,6 +70,49 @@ tr:hover {background-color: #D6EEEE;}
   overflow: hidden;
 }
 </style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            height:2000px; /* Scrollni ko'rish uchun */
+        }
+
+        /* Home Button */
+        .home-btn{
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 20px;
+            background: #0d6efd;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0,0,0,.25);
+            transition: .3s;
+            z-index: 9999;
+        }
+
+        .home-btn i{
+            font-size:18px;
+        }
+
+        .home-btn:hover{
+            background:#084298;
+            transform: translateY(-2px);
+        }
+    </style>
+    <a href="index.html" class="home-btn">
+        <i class="fas fa-house"></i>
+        Qaytish
+    </a>
+
 </head>
 
 <body>
@@ -112,6 +155,14 @@ tr:hover {background-color: #D6EEEE;}
         <!-- Spinner End -->
 
       </div>
+      </div>
+    </div>
+
+    <!-- <button class="accordion">Sun'iy intellekt bilan muloqot</button>
+    <div class="panel">
+      123
+       
+    </div> -->
 
 
     <!-- Full Screen Search Start -->
